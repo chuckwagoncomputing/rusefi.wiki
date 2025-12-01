@@ -1,10 +1,8 @@
 # Master list of fuel pages
 
-<details markdown="1"><summary><u>rusEFI Project</u></summary>
+??? abstract "rusEFI Project"
 
-* [rusEFI Project Fuel](rusEFI-project-Fuel)
-
-</details>
+    * [rusEFI Project Fuel](rusEFI-project-Fuel)
 
 <details markdown="1"><summary><u>Fuel Algorithms</u></summary>
 
